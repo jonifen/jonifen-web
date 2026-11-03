@@ -1,6 +1,6 @@
 {
   "baseURL": "/",
-  "languageCode": "en-gb",
+  "locale": "en-gb",
   "params": {
     "indexSections": ["post"],
     "indexPostCount": 5,
