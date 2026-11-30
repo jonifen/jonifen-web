@@ -3,7 +3,7 @@ type: "post"
 title: "Logitech G29 Clutch stuck at 50% when unpressed"
 date: 2026-11-03T21:45:13Z
 author: "Jon"
-tags: ["posts", "sim-racing"]
+tags: ["sim-racing"]
 ---
 I encountered a problem this past week where the clutch pedal on my Logitech G29 wheel was stuck at 50% even when I wasn't pushing the pedal down. I also noticed that if I touched the pedal even a tiny amount, then it would go straight to 100%, almost like it was behaving as a digital button rather than a progressive lever that applies the amount that it's pushed.
 
