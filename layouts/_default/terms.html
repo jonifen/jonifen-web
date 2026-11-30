@@ -13,7 +13,7 @@
     {{ range .Data.Terms.ByCount }}
     <a href="{{ .Page.Permalink }}" class="note-summary panel-link">
       <div>
-        <h2 class="summary">{{ .Page.Title }}</h2>
+        <h2 class="summary">{{ lower .Page.Title }}</h2>
         <p>
           {{ .Count }} posts
         </p>
