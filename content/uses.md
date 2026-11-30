@@ -38,17 +38,18 @@ title: "Uses"
 - M1 Pro
 - 16GB RAM
 - 512GB
-- MacOS Tahoe
+- MacOS Golden Gate
 
 ### 2015 MacBook Air 13"
 
 - MacBookAir7,2
-- 4 × Intel® Core™ i7-5650U CPU @ 2.20GHz
+- Intel® Core™ i7-5650U CPU @ 2.20GHz
 - 8GB RAM
 - Intel HD Graphics 6000
 - 1TB NVMe SSD
 - MacOS Monterey
-- Arch Linux with KDE Plasma
+- Garuda Linux (Mokka)
+- Arch Linux (with KDE Plasma)
 
 ## Other devices
 

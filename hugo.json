@@ -4,6 +4,7 @@
   "params": {
     "indexSections": ["post"],
     "indexPostCount": 5,
+    "siteTitle": "Jon Cain",
     "footline": "",
     "description": "This is a site about software development, general tech and some completely random junk!",
     "images": ["images/og-avatar.png"],
@@ -35,7 +36,7 @@
       "lineNos": false,
       "lineNumbersInTable": false,
       "noClasses": true,
-      "style": "solarized-dark256",
+      "style": "tokyonight-night",
       "tabWidth": 2
     }
   }

@@ -11,6 +11,14 @@
   --green-yellow-light: #BAFF70;
   --pumpkin-spice: #ED7D3A;
 
+  --stone-brown: #534D41;
+  --apricot-cream: #F0CEA0;
+  --orange: #F3A712;
+  --dark-goldenrod: #AE7709;
+  --twilight-indigo: #29335C;
+  --space-indigo: #191F38;
+  --scarlet-rush: #DB2B39;
+
   /* Palette setup */
   --backgroundColour: var(--carbon-black);
   --backgroundCodeColour: var(--shadow-grey);
@@ -96,8 +104,8 @@ footer {
 
 .summary-list-item {
   margin-top: 1rem;
-  border-left: 0.25rem solid var(--amethyst-smoke);
-  border-radius: 1rem;
+  border-left: 0.25rem solid var(--scarlet-rush);
+  border-radius: 0;
   padding: 0.5rem 1rem;
 }
   .summary-list-item:hover {
