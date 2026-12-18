@@ -1,0 +1,4 @@
+<input type="checkbox" id="mobile-nav-toggle" class="mobile-nav-state">
+<nav class="mobile-nav-panel" aria-label="Primary">
+    {{ range hugo.Data.Menu }}<li class="nav-item"><a href="{{ .URL | absURL }}" alt="{{ .Title }}" title="{{ .Title }}"><span>{{ .Name }}</span></a></li>{{ end }}
+</nav>
