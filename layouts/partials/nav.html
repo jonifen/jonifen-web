@@ -1,3 +1,9 @@
 <ul class="nav">
-	{{ range hugo.Data.Menu }}<li class="nav-item"><a href="{{ .URL | absURL }}" alt="{{ .Title }}" title="{{ .Title }}"><span>{{ .Name }}</span></a></li>{{ end }}
+    {{ range hugo.Data.Menu }}<li class="nav-item"><a href="{{ .URL | absURL }}" alt="{{ .Title }}" title="{{ .Title }}"><span>{{ .Name }}</span></a></li>{{ end }}
 </ul>
+<div class="mobile-nav">
+    <label for="mobile-nav-toggle" class="hamburger">
+        <span class="hamburger-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="hamburger-caption" aria-hidden="true">Menu</span>
+    </label>
+</div>

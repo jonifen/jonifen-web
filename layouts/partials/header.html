@@ -1,8 +1,10 @@
-  <header id="header">
-    <div class="container">
-      <div class="heading">
-        <a href="{{.Site.BaseURL}}">{{.Site.Params.siteTitle}}</a>
-      </div>
-      {{ partial "nav" . }}
+<header id="header">
+  <div class="container">
+    <div class="heading">
+      <a href="{{.Site.BaseURL}}">{{.Site.Params.siteTitle}}</a>
     </div>
-  </header>
+    {{ partial "nav" . }}
+  </div>
+</header>
+
+{{ partial "mobile-nav" . }}
