@@ -7,7 +7,7 @@ description: "Software Developer in JavaScript and C#. Husband and Dad of 4. Old
 ---
 Hi, I'm Jon 👋
 
-I've been around the block a while, starting with web development as a hobby in the late 1990s, before going to University, and entering the world of work in the early 2000s before getting into software development in 2009. I've been here ever since.
+I've been around the block a while, starting with web development as a hobby in the late 1990s, before going to University, and entering the world of work in the early 2000s before getting into software development in 2007. I've been here ever since.
 
 I've been blogging on/off since I first started with computers. Sadly, a lot of the content I've created over the years has been lost (some intentionally, some not so), and so this iteration only goes back as far as 2012. I've continued to write on/off ever since.
 
